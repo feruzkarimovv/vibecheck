@@ -1,0 +1,12 @@
+{
+  "name": "test-project",
+  "dependencies": {
+    "express": "^4.18.0",
+    "react-async-data-hooks": "^1.0.0",
+    "flask-restful-swagger-3": "^2.0.0",
+    "node-fetch-retry-enhanced": "^1.0.0"
+  },
+  "devDependencies": {
+    "vitest": "^1.0.0"
+  }
+}

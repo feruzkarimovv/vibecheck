@@ -1,0 +1,6 @@
+{
+  "severity": "medium",
+  "ignore": [],
+  "exclude": ["**/test/**", "**/node_modules/**", "**/dist/**"],
+  "languages": ["python", "javascript", "typescript"]
+}
